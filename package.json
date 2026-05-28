@@ -1,0 +1,12 @@
+{
+  "name": "wordle-pt",
+  "version": "1.0.0",
+  "description": "Wordle em Português - jogo de adivinhar palavras no terminal",
+  "main": "wordle.js",
+  "scripts": {
+    "start": "node wordle.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
